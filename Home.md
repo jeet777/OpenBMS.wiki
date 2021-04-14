@@ -6,11 +6,11 @@ At this point of time there is no standard communication protocol. This can be d
 # Key Features
 * 4 No on-board temperature sensors
 * 8 No configurable digital/analog inputs
-* Supports up to 30 cells
+* 30 cells support
 * Redundant voltage, temperature and current protection
 * Adaptive charge control algorithm
-* Supports multiple wake-up sources.
-* support for telematics
+* Multiple wake-up source support.
+* Telematics Support
 * Communication: CAN, BLE/ UART
 * Event Data Recording
 * open wire detection
